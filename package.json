@@ -1,0 +1,11 @@
+{
+  "name": "amofin-telegram-bot",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Amòfin — Olaoluwa Age Group Constitutional Advisor Telegram bot",
+  "dependencies": {
+    "@upstash/redis": "^1.34.0",
+    "grammy": "^1.30.0"
+  },
+  "engines": { "node": "22.x" }
+}
